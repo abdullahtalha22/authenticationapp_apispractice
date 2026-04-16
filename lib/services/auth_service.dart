@@ -18,7 +18,7 @@ class AuthService {
         }),
       );
 
-      final data = jsonDecode(response.body);
+      final data = jsonDecode(response.body);  
 
       if (response.statusCode == 200) {
         return {
